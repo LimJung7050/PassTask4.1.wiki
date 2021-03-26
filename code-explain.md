@@ -6,3 +6,5 @@ This is the codes explanation. The home page of the website, which is home.html 
 After head section, the body section writes the entire content in the page and encloses within its tags. 
 
 At the navigation bar, all of them are coded in ordered list. In order to highlight the list we chosen, just simply add a "active" behind the class="nav-link". <a href=" "> will bring us to the link behind it.
+
+Also in the naavigation bar, the way to link the page to other using to use the href and type the other page name so that the website do know which page the user want to visit.
